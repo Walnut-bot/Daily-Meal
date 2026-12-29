@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Politique de confidentialité — Daily-Meal</title>
+    <style>
+      :root {
+        --brand: #16a34a;
+        --brand-light: #dcfce7;
+        --bg: #f9fafb;
+        --surface: #ffffff;
+        --text: #1f2937;
+        --muted: #4b5563;
+        --border: #e5e7eb;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --brand: #22c55e;
+          --brand-light: #052e16;
+          --bg: #111827;
+          --surface: #1f2937;
+          --text: #f9fafb;
+          --muted: #d1d5db;
+          --border: #374151;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family:
+          -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+          sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      header {
+        background: var(--brand);
+        color: #ffffff;
+        padding: 2rem 1rem;
+        text-align: center;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 1.75rem;
+      }
+      header p {
+        margin: 0.4rem 0 0;
+        opacity: 0.92;
+        font-size: 0.95rem;
+      }
+      main {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 1.5rem 1rem 3rem;
+      }
+      section {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 1.25rem 1.4rem;
+        margin-bottom: 1rem;
+      }
+      h2 {
+        margin-top: 0;
+        font-size: 1.15rem;
+        color: var(--brand);
+      }
+      p,
+      li {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+      ul {
+        padding-left: 1.25rem;
+        margin-bottom: 0;
+      }
+      .meta {
+        background: var(--brand-light);
+        border: none;
+      }
+      .meta p {
+        margin: 0.25rem 0;
+        color: var(--text);
+      }
+      a {
+        color: var(--brand);
+      }
+      footer {
+        text-align: center;
+        color: var(--muted);
+        font-size: 0.85rem;
+        margin-top: 1.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Politique de confidentialité — Daily-Meal</h1>
+      <p>Dernière mise à jour : 29 décembre 2026</p>
+    </header>
+    <main>
+      <section class="meta">
+        <p><strong>Éditeur :</strong> Daily-Meal</p>
+        <p>
+          <strong>Contact confidentialité :</strong>
+          <a href="mailto:assogbamichel437@gmail.com">assogbamichel437@gmail.com</a>
+        </p>
+        <p>
+          <strong>Suppression de compte :</strong>
+          <a href="./delete-account.html">Consulter la procédure de suppression</a>
+        </p>
+      </section>
+
+      <section>
+        <h2>1. Données collectées</h2>
+        <p>Daily-Meal collecte uniquement les données nécessaires à son fonctionnement :</p>
+        <ul>
+          <li><strong>Compte utilisateur :</strong> adresse e-mail, nom d’affichage, UUID.</li>
+          <li>
+            <strong>Contenu personnel :</strong> recettes, ingrédients personnels, stock
+            alimentaire, plannings de repas, liste de courses et photos de recettes ajoutées
+            volontairement.
+          </li>
+          <li>
+            <strong>Compteurs d’usage IA :</strong> date, nombre de photos analysées, modèle utilisé
+            et nombre d’ingrédients détectés (aucune image stockée).
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Stockage et sécurité</h2>
+        <p>
+          Les données distantes sont hébergées sur Supabase (région Union européenne
+          <code>eu-west-3</code>) avec isolation stricte par compte (Row Level Security). Les
+          photos de recettes sont conservées dans un stockage privé accessible par URLs signées
+          temporaires (1 h). Les sessions mobiles sont chiffrées via SecureStore. Une copie locale
+          SQLite est utilisée pour le mode hors ligne et effacée à la déconnexion ou à la
+          suppression du compte.
+        </p>
+      </section>
+
+      <section>
+        <h2>3. Analyse photo par IA (« Scanner mon stock »)</h2>
+        <ul>
+          <li>
+            Cette fonctionnalité est facultative et exige votre consentement explicite avant tout
+            envoi d’image.
+          </li>
+          <li>
+            Les photos compressées (&lt; 2 Mo) transitent vers le fournisseur configuré côté serveur
+            (Google Gemini API ou OpenAI) et ne sont jamais conservées par Daily-Meal.
+          </li>
+          <li>
+            <strong>Note offre gratuite Google AI Studio :</strong> sur le Free Tier, Google
+            indique que les contenus transmis peuvent servir à améliorer ses produits. Évitez de
+            photographier des visages ou des documents personnels.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Permissions de l’appareil</h2>
+        <p>
+          Daily-Meal utilise uniquement l’appareil photo et la galerie photos lorsque vous choisissez
+          d’illustrer une recette ou de scanner vos provisions. Aucune permission microphone,
+          localisation ou contacts n’est demandée.
+        </p>
+      </section>
+
+      <section>
+        <h2>5. Vos droits et suppression</h2>
+        <p>
+          Vous pouvez modifier votre profil ou supprimer définitivement votre compte et toutes vos
+          données à tout moment depuis <strong>Mon profil → Supprimer mon compte et mes données</strong>
+          (ou voir la <a href="./delete-account.html">procédure dédiée</a>).
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Partage avec des tiers</h2>
+        <p>
+          Daily-Meal ne vend, ne loue et ne partage aucune donnée personnelle à des fins
+          publicitaires ou de suivi inter-applications. Les seuls sous-traitants techniques sont
+          Supabase et, sur action volontaire de scan photo, Google (Gemini API) ou OpenAI.
+        </p>
+      </section>
+
+      <footer>Daily-Meal — Application mobile Android &amp; iOS</footer>
+    </main>
+  </body>
+</html>

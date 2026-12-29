@@ -1,0 +1,10 @@
+# Configuration Supabase CLI — Daily-Meal
+# Les fonctions ci-dessous valident explicitement le JWT utilisateur via
+# `supabaseAdmin.auth.getUser(accessToken)` afin de rester compatibles avec
+# les nouvelles clés publiques `sb_publishable_...` sur l'en-tête `apikey`.
+
+[functions.delete-account]
+verify_jwt = false
+
+[functions.analyze-stock-photo]
+verify_jwt = false
